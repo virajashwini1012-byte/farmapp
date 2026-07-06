@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AgriConnect App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+    <h1>🌾 AgriConnect</h1>
+    <p>Loading...</p>
+</div>
+
+<!-- Login -->
+<div id="login" class="hidden">
+    <h2>Welcome</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- Home -->
+<div class="app hidden" id="home">
+    <h1 id="welcomeText">Hello 👋</h1>
+    <h3>Select Waste Type</h3>
+
+    <button onclick="selectWaste('crop')">🌾 Crop Waste</button>
+    <button onclick="selectWaste('animal')">🐄 Animal Waste</button>
+    <button onclick="selectWaste('leaves')">🍂 Dry Leaves</button>
+</div>
+
+<!-- Result -->
+<div id="result" class="hidden">
+    <div class="card">
+        <h2 id="resultText"></h2>
+        <button onclick="showBuyers()">📍 View Nearby Buyers</button>
+        <button onclick="goHome()">⬅ Back</button>
+    </div>
+</div>
+
+<!-- Buyers -->
+<div id="buyers" class="hidden">
+    <h2>📍 Nearby Buyers</h2>
+
+    <div class="card">
+        <h3>🌾 Green Agro Market ⭐4.5</h3>
+        <p>📍 2 km away</p>
+        <a href="tel:9876543210" class="call-btn">📞 Call</a>
+        <a href="https://wa.me/919876543210" class="msg-btn">💬 WhatsApp</a>
+    </div>
+
+    <div class="card">
+        <h3>🐄 Local Dairy Farm ⭐4.2</h3>
+        <p>📍 3 km away</p>
+        <a href="tel:9123456780" class="call-btn">📞 Call</a>
+        <a href="https://wa.me/919123456780" class="msg-btn">💬 WhatsApp</a>
+    </div>
+
+    <div class="card">
+        <h3>♻️ BioFuel Center ⭐4.0</h3>
+        <p>📍 5 km away</p>
+        <a href="tel:9000000000" class="call-btn">📞 Call</a>
+        <a href="https://wa.me/919000000000" class="msg-btn">💬 WhatsApp</a>
+    </div>
+
+    <button onclick="goHome()">⬅ Back</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
